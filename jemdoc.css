@@ -135,6 +135,33 @@ h2 {
 	font-size: 125%;
 }
 
+h2 .news-burst {
+	display: inline-block;
+	transform-origin: center;
+	animation: news-burst-pop 2s ease-in-out infinite;
+}
+
+@keyframes news-burst-pop {
+	0%, 62%, 100% {
+		transform: scale(1) rotate(0);
+	}
+	70% {
+		transform: scale(1.18) rotate(-9deg);
+	}
+	78% {
+		transform: scale(0.96) rotate(9deg);
+	}
+	86% {
+		transform: scale(1.1) rotate(-5deg);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	h2 .news-burst {
+		animation: none;
+	}
+}
+
 h2 + h3 {
     padding-top: 0.2em;
 }

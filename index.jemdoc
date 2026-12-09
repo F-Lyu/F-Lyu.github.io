@@ -1,4 +1,4 @@
-# jemdoc: nodefaultcss, addcss{jemdoc.css?v=74cc06cbdd12}, title{Welcome to Feng Lyu's Homepage}
+# jemdoc: nodefaultcss, addcss{jemdoc.css?v=74cc06cbdd13}, title{Welcome to Feng Lyu's Homepage}
 
 ~~~
 {}{raw}
@@ -18,7 +18,7 @@ Director of the End-Edge-Cloud Intelligent Computing Lab</p>
 </div>
 ~~~
 
-== News
+== News {{<span class="news-burst" aria-hidden="true">💥</span>}}
 
 # MedSense provisionally uses Nov. 2026 (current month; not visible in the supplied email screenshot). Scaling LLMs uses its online publication month. All other News months have been confirmed by the user.
 ~~~
