@@ -5,7 +5,8 @@
     if (!section) return;
 
     var list = section.querySelector("ul");
-    if (!list || list.children.length <= 15) return;
+    var visibleNewsCount = 10;
+    if (!list || list.children.length <= visibleNewsCount) return;
 
     var archive = document.createElement("details");
     archive.className = "news-archive";
@@ -16,8 +17,8 @@
     archive.appendChild(summary);
 
     var olderNews = document.createElement("ul");
-    while (list.children.length > 15) {
-        olderNews.appendChild(list.children[15]);
+    while (list.children.length > visibleNewsCount) {
+        olderNews.appendChild(list.children[visibleNewsCount]);
     }
     archive.appendChild(olderNews);
     var more = section.querySelector(".news-more");
