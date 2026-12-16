@@ -511,13 +511,9 @@ foot11
     }
 }
 
-/* News always offers a full-list link, or a disclosure when older entries are folded. */
+/* Keep the link to the full News page visible below the homepage preview. */
 .news-more {
     display: block;
-}
-
-.news-more,
-.news-archive > summary {
     width: fit-content;
     margin-left: 1.25em;
     padding: 0.15em 0.25em;
@@ -528,18 +524,12 @@ foot11
     list-style: none;
 }
 
-.news-archive > summary::-webkit-details-marker {
-    display: none;
-}
-
-.news-more:hover,
-.news-archive > summary:hover {
+.news-more:hover {
     border-bottom: none;
     text-decoration: underline;
 }
 
-.news-more:focus-visible,
-.news-archive > summary:focus-visible {
+.news-more:focus-visible {
     outline: 2px solid #527bbd;
     outline-offset: 2px;
 }
